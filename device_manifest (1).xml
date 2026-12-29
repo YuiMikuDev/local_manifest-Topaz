@@ -11,7 +11,7 @@
   <remote name="belowzeroiq" fetch="https://github.com/belowzeroiq" />
 
   <!-- Device -->
-  <project name="android_device_xiaomi_tapas" path="device/xiaomi/tapas" remote="miku" revision="17-new" />
+  <project name="android_device_xiaomi_tapas" path="device/xiaomi/tapas" remote="miku" revision="17.2" />
   <project name="proprietary_vendor_xiaomi_tapas" path="vendor/xiaomi/tapas" remote="belowzeroiq" revision="17-newfw" />
   <project name="android_device_xiaomi_tapas-kernel" path="device/xiaomi/tapas-kernel" remote="belowzeroiq" revision="17-newfw" />
 
