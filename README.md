@@ -1,7 +1,7 @@
 Simple clone
 
 ```
-git clone --depth=1 https://github.com/YuiMikuDev/local_manifests -b main .repo/local_manifests
+git clone --depth=1 https://github.com/YuiMikuDev/local_manifests -b rising-17 .repo/local_manifests
 ```
 Then
 ```
