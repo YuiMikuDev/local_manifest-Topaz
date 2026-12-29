@@ -7,7 +7,7 @@
   <remote name="tapas-playground-ssh" fetch="git@github.com:SM6225-Android-Playground" />
   <remote name="tapas-playground-gitlab" fetch="https://gitlab.com/Masood-J" />
   <remote name="axion-devices" fetch="https://github.com/AxionAOSP-devices" />
-  <remote name="Miku" fetch="https://github.com/YuiMikuDev" />
+  <remote name="miku" fetch="https://github.com/YuiMikuDev" />
   <remote name="belowzeroiq" fetch="https://github.com/belowzeroiq" />
 
   <!-- Device -->
@@ -57,7 +57,7 @@
 
   <!-- Dolby & MiuiCamera -->
   <project name="android_device_xiaomi_tapas-miuicamera" path="device/xiaomi/tapas-miuicamera" remote="tapas-playground-ssh" revision="17" />
-  <project name="android_hardware_dolby" path="hardware/dolby" remote="ansh-dt" revision="lunaris" />
+  <project name="android_hardware_dolby" path="hardware/dolby" remote="tapas-playground-gitlab" revision="lunaris" />
   <project name="vendor_xiaomi_tapas-miuicamera" path="vendor/xiaomi/tapas-miuicamera" remote="tapas-playground-gitlab" revision="16" />
 
   <!-- Add-on -->
