@@ -9,9 +9,10 @@
   <remote name="rexons-aosp" fetch="git@github.com:Rexons-AOSP-Projects" />
   <remote name="axion-devices" fetch="https://github.com/AxionAOSP-devices" />
   <remote name="miku" fetch="https://github.com/YuiMikuDev" />
+  <remote name="tsar" fetch="https://github.com/Codename-riho" />
 
   <!-- Device -->
-  <project name="android_device_xiaomi_tapas-sm6225" path="device/xiaomi/tapas" remote="miku" revision="shinkai-17.2" />
+  <project name="android_device_xiaomi_tapas-sm6225" path="device/xiaomi/tapas" remote="miku" revision="17" />
   <project name="proprietary_vendor_xiaomi_tapas" path="vendor/xiaomi/tapas" remote="tapas-playground" revision="16" />
   <project name="android_device_xiaomi_tapas-kernel" path="device/xiaomi/tapas-kernel" remote="tapas-playground" revision="16-gki" />
 
@@ -68,5 +69,9 @@
 
   <!-- Add-on -->
   <project name="android_packages_apps_KProfiles" path="packages/apps/KProfiles" remote="axion-devices" revision="axion" />
+
+  <!-- Telephony: fork TapasKitchen (branch 17; fix DataServiceCallbackWrapper untuk blob QTI) -->
+  <remove-project path="frameworks/opt/telephony" />
+  <project path="frameworks/opt/telephony" name="android_frameworks_opt_telephony" remote="tsar" revision="17" />
 
 </manifest>
